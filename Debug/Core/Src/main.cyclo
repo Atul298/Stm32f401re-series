@@ -1,0 +1,11 @@
+../Core/Src/main.c:67:6:MCP2515_CS_Low	1
+../Core/Src/main.c:74:6:MCP2515_CS_High	1
+../Core/Src/main.c:81:6:MCP2515_Reset	1
+../Core/Src/main.c:97:9:MCP2515_ReadRegister	1
+../Core/Src/main.c:127:6:MCP2515_WriteRegister	1
+../Core/Src/main.c:150:5:main	6
+../Core/Src/main.c:426:6:SystemClock_Config	3
+../Core/Src/main.c:473:13:MX_SPI1_Init	2
+../Core/Src/main.c:511:13:MX_USART2_UART_Init	2
+../Core/Src/main.c:544:13:MX_GPIO_Init	1
+../Core/Src/main.c:586:6:Error_Handler	1
